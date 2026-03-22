@@ -1,2 +1,0 @@
-# Sadržaj
-[opceniuti opis]([https://(https://github.com/Korisnicki-zahtjevi-za-softver-za-upravljanje-rent-a-car-servisom/wiki##1.UVOD)](https://(https/github.com/Korisnicki-zahtjevi-za-softver-za-upravljanje-rent-a-car-servisom/wiki##1.UVOD))
