@@ -226,10 +226,38 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 
 ### 3.1. Dinamika realizacije zahtjeva
 U aplikaciji će biti realizirani svi zahtjevi:
-* **FZ-**
-* **FZ-**
-* **FZ-**
-* **FZ-**
-* **FZ-**
-* **FZ-**
+* **FZ-1** - Sustav će omogućiti pristup samo autentificiranim korisnicima.
+* **FZ-2** - Sustav će omogućiti unos novog vozila uz ključne podatke (naziv, marka, datum posljednje registracije, početna kilometraža u tekućoj godini, godište, broj registracije, gorivo, prosječna potrošnja, kategorija).
+* **FZ-3** - Sustav će omogućiti prikaz svih vozila i njihovih podataka iz baze.
+* **FZ-4** - Sustav će omogućiti rezervaciju vozila po satu ili danu uz unos trajanja rezervacije i podataka o klijentu.
+* **FZ-5** - Sustav će onemogućiti rezervaciju vozila ako je vozilo već rezervirano ili na servisu u istom terminu.
+* **FZ-6** - Sustav će omogućiti unos termina servisa za vozilo uz označavanje da se radi o servisu.
+* **FZ-7** - Sustav će omogućiti unos podataka o stanju vozila nakon povratka, uključujući kilometražu i oštećenja.
+* **FZ-8** - Sustav će omogućiti izradu izvještaja o korištenju vozila i financijskim rezultatima u zadanom razdoblju.
+* **FZ-9** - Sustav će omogućiti prikaz statističkih podataka o korištenju vozila i dobiti po vozilu.
+* **FZ-10** - Sustav će omogućiti automatski obračun cijene najma na temelju trajanja i vrste rezervacije.
+* **FZ-11** - Sustav mora omogućiti prikaz vozila kojima ističe registracija za manje od mjesec dana.
+
+## 4. NEFUNKCIONALNI ZAHTJEVI
+### 4.1. Izgled softvera
+**NFZ-1** - Sustav će koristiti konzistentne boje i ikone za status vozila.
+**NFZ-2** - Sustav će imati pregledan prikaz komponenti s velikim interaktivnim gumbima.
+
+### 4.2. Upotrebljivost softvera
+**NFZ-3** - Administrativne funkcionalnosti bit će dostupne samo ovlaštenim korisnicima.
+**NFZ-4** - Sustav će omogućiti jednostavno korištenje i navigaciju za korisnike bez tehnološkog predznanja.
+
+### 4.3. Performanse softvera
+**NFZ-5** - Sustav će osigurati točnost izračuna cijene najma, bez pogrešaka u financijskim izvještajima.
+
+### 4.4. Izvođenje softvera i okruženje
+**NFZ-6** - Sustav će omogućiti lokalno korištenje unutar poslovnice bez gubitka podataka ili kolizije rezervacija.
+
+### 4.5. Sigurnost i privatnost
+**NFZ-7** - Sustav će omogućiti pristup administrativnim funkcijama samo ovlaštenim zaposlenicima putem prijave.
+
+### 4.6. Ostalo
+Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
+
+## 5. SKICE ZASLONA
 
