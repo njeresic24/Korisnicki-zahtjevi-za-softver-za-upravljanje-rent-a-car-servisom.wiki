@@ -276,6 +276,7 @@ U aplikaciji će biti realizirani svi zahtjevi:
 ## 4. NEFUNKCIONALNI ZAHTJEVI
 ### 4.1. Izgled softvera
 **NFZ-1** - Sustav će koristiti konzistentne boje i ikone za status vozila.
+
 **NFZ-2** - Sustav će imati pregledan prikaz komponenti s velikim interaktivnim gumbima.
 
 ### 4.2. Upotrebljivost softvera
