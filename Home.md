@@ -170,6 +170,10 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | **Prioritet [1-5]** | 1 |
 | **Izvor** | Zaposlenici rent-a-car servisa |
 
+**Skica: Prikaz unosa nove rezervacije.**
+<img width="1918" height="917" alt="Unos nove rezervacije" src="https://github.com/user-attachments/assets/b6ae7dc8-5a72-4ca4-9dc9-5f23d0c14dd7" />
+
+
 ---
 
 | **Identifikator** | **FZ-5** |
@@ -307,15 +311,19 @@ Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 <img width="1912" height="923" alt="4 – Prikaz unosa novog vozila (FZ-2)" src="https://github.com/user-attachments/assets/2d254d20-6d6b-4997-bd49-fac4df746554" />
 
 ---
-### **5.5. Prikaz vozila kojima je potrebno servisiranje.**
+### **5.5. Prikaz unosa nove rezervacije.**
+<img width="1918" height="917" alt="Unos nove rezervacije" src="https://github.com/user-attachments/assets/5a92d2ce-f51c-4496-80cd-2c2900a52a51" />
+
+---
+### **5.6. Prikaz vozila kojima je potrebno servisiranje.**
 <img width="1917" height="923" alt="5 – Prikaz vozila kojima ističe registracija za manje od 30 dana (FZ-11)" src="https://github.com/user-attachments/assets/281fe62a-9e40-4e12-8127-7dad14d2f575" />
 
 ---
-### **5.6. Prikaz unosa servisa.**
+### **5.7. Prikaz unosa servisa.**
 <img width="1916" height="922" alt="6 – Prikaz unosa servisa (FZ-6)" src="https://github.com/user-attachments/assets/42267e03-5144-43ea-a309-1fb7ce778deb" />
 
 ---
-### **5.7. Prikaz statističkih podataka o korištenju vozila i dobiti po vozilu.**
+### **5.8. Prikaz statističkih podataka o korištenju vozila i dobiti po vozilu.**
 <img width="1918" height="922" alt="7 - Prikaz statističkih podataka o korištenju vozila i dobiti po vozilu (FZ-9)" src="https://github.com/user-attachments/assets/6a7bbcdd-0f58-4407-b6d4-d563fba22567" />
 
 
