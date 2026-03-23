@@ -123,7 +123,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | **Prioritet [1-5]** | 1 |
 | **Izvor** | Zaposlenici rent-a-car servisa |
 
-**Skica: Početno sučelje za odabir korisničke uloge i Prijava korisnika u aplikaciju.**
+**Skica: Početno sučelje za odabir korisničke uloge i Prijava korisnika u sustav.**
 <img width="1366" height="768" alt="2 - Početno sučelje za odabir korisničke uloge" src="https://github.com/user-attachments/assets/7d2cf1a8-6463-4a11-84cf-be3acb69f043" />
 
   
@@ -290,4 +290,32 @@ U aplikaciji će biti realizirani svi zahtjevi:
 Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 
 ## 5. SKICE ZASLONA
+
+### **5.1. Slika početnog sučelja za odabir korisničke uloge.**
+<img width="1366" height="768" alt="2 - Početno sučelje za odabir korisničke uloge" src="https://github.com/user-attachments/assets/3cb905fd-5805-42eb-9ef9-a3f3ded3711f" />
+
+---
+### **5.2. Slika prijave korisnika u sustav.**
+<img width="1366" height="768" alt="Prijava u app" src="https://github.com/user-attachments/assets/6af1f100-1e59-4e11-9868-a7d192a2d715" />
+
+---
+### **5.3. Prikaz voznog parka.**
+<img width="1917" height="923" alt="3 - Prikaz voznog parka (FZ-3-)" src="https://github.com/user-attachments/assets/fd23abe7-269a-4128-ba3c-226632c08001" />
+
+---
+### **5.4. Prikaz unosa novog vozila.**
+<img width="1912" height="923" alt="4 – Prikaz unosa novog vozila (FZ-2)" src="https://github.com/user-attachments/assets/2d254d20-6d6b-4997-bd49-fac4df746554" />
+
+---
+### **5.5. Prikaz vozila kojima je potrebno servisiranje**
+<img width="1917" height="923" alt="5 – Prikaz vozila kojima ističe registracija za manje od 30 dana (FZ-11)" src="https://github.com/user-attachments/assets/281fe62a-9e40-4e12-8127-7dad14d2f575" />
+
+---
+### **5.6. Prikaz unosa servisa.**
+<img width="1916" height="922" alt="6 – Prikaz unosa servisa (FZ-6)" src="https://github.com/user-attachments/assets/42267e03-5144-43ea-a309-1fb7ce778deb" />
+
+---
+### **5.7. Prikaz statističkih podataka o korištenju vozila i dobiti po vozilu.**
+<img width="1918" height="922" alt="7 - Prikaz statističkih podataka o korištenju vozila i dobiti po vozilu (FZ-9)" src="https://github.com/user-attachments/assets/6a7bbcdd-0f58-4407-b6d4-d563fba22567" />
+
 
