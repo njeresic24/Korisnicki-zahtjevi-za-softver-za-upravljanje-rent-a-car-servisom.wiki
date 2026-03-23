@@ -30,7 +30,8 @@
 ### [5.2. Slika prijave korisnika u sustav.](https://github.com/njeresic24/Korisnicki-zahtjevi-za-softver-za-upravljanje-rent-a-car-servisom/wiki#52-slika-prijave-korisnika-u-sustav)
 ### [5.3. Prikaz voznog parka](https://github.com/njeresic24/Korisnicki-zahtjevi-za-softver-za-upravljanje-rent-a-car-servisom/wiki#53-prikaz-voznog-parka)
 ### [5.4. Prikaz unosa novog vozila.](https://github.com/njeresic24/Korisnicki-zahtjevi-za-softver-za-upravljanje-rent-a-car-servisom/wiki#54-prikaz-unosa-novog-vozila)
-### [5.5. Prikaz vozila kojima je potrebno servisiranje.](https://github.com/njeresic24/Korisnicki-zahtjevi-za-softver-za-upravljanje-rent-a-car-servisom/wiki#55-prikaz-vozila-kojima-je-potrebno-servisiranje)
-### [5.6. Prikaz unosa servisa.](https://github.com/njeresic24/Korisnicki-zahtjevi-za-softver-za-upravljanje-rent-a-car-servisom/wiki#56-prikaz-unosa-servisa)
-### [5.7. Prikaz statističkih podataka o korištenju vozila i dobiti po vozilu.](https://github.com/njeresic24/Korisnicki-zahtjevi-za-softver-za-upravljanje-rent-a-car-servisom/wiki#57-prikaz-statisti%C4%8Dkih-podataka-o-kori%C5%A1tenju-vozila-i-dobiti-po-vozilu)
+### [5.5. Prikaz unosa nove rezervacije.]()
+### [5.6. Prikaz vozila kojima je potrebno servisiranje.](https://github.com/njeresic24/Korisnicki-zahtjevi-za-softver-za-upravljanje-rent-a-car-servisom/wiki#55-prikaz-vozila-kojima-je-potrebno-servisiranje)
+### [5.7. Prikaz unosa servisa.](https://github.com/njeresic24/Korisnicki-zahtjevi-za-softver-za-upravljanje-rent-a-car-servisom/wiki#56-prikaz-unosa-servisa)
+### [5.8. Prikaz statističkih podataka o korištenju vozila i dobiti po vozilu.](https://github.com/njeresic24/Korisnicki-zahtjevi-za-softver-za-upravljanje-rent-a-car-servisom/wiki#57-prikaz-statisti%C4%8Dkih-podataka-o-kori%C5%A1tenju-vozila-i-dobiti-po-vozilu)
 
