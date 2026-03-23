@@ -307,7 +307,7 @@ Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 <img width="1912" height="923" alt="4 – Prikaz unosa novog vozila (FZ-2)" src="https://github.com/user-attachments/assets/2d254d20-6d6b-4997-bd49-fac4df746554" />
 
 ---
-### **5.5. Prikaz vozila kojima je potrebno servisiranje**
+### **5.5. Prikaz vozila kojima je potrebno servisiranje.**
 <img width="1917" height="923" alt="5 – Prikaz vozila kojima ističe registracija za manje od 30 dana (FZ-11)" src="https://github.com/user-attachments/assets/281fe62a-9e40-4e12-8127-7dad14d2f575" />
 
 ---
