@@ -60,7 +60,7 @@ U **poglavlju 1** opisuju se tipovi vozila dostupni za najam, područje poslovan
 
 **Poglavlje 2** fokus stavlja na svrhu uvođenja aplikacije koja zaposlenicima pomaže u svakodnevnom radu.
 
-U **poglavlju 3** definira se evidencija voznog parka zajedno sa svim potrebnim podacima o vozilu i njigova kategorizacija.
+U **poglavlju 3** definira se evidencija voznog parka zajedno sa svim potrebnim podacima o vozilu i njihova kategorizacija.
 
 **Poglavlje 4** sadrži funkcionalnosti aplikacije vezane uz rezervaciju i servisiranje vozila.
 
