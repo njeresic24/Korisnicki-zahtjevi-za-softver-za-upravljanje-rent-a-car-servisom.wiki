@@ -108,7 +108,7 @@ S obzirom na problemsku domenu i karakteristike rješenja, nisu uočena dodatna 
 Od izvođača se očekuje da Rentbox bude razvijen na profesionalan i pouzdan način. Naručitelj ne postavlja specifična ograničenja vezana uz metodologiju, alate ili tehnologije izrade.
 
 ### 2.5. Pretpostavke i ovisnosti
-Pretpostavlja se da će zaposlenici i voditelj servisa imati osnovne vještine i znanje za korištenje aplikacije. Aplikacija ovisi o ispravnom unosu podataka o vozilima, rezervacijama, servisima i redovitom ažuriranju baze podataka. Također, smatra se da u vremenskom periodu izrade aplikacije neće biti promjena u zakonima i korištenim tehnologijama koje bi mogla izazvati promjene u softveru.
+Pretpostavlja se da će zaposlenici i voditelj servisa imati osnovne vještine i znanje za korištenje aplikacije. Aplikacija ovisi o ispravnom unosu podataka o vozilima, rezervacijama, servisima i redovitom ažuriranju baze podataka. Također, smatra se da u vremenskom periodu izrade aplikacije neće biti promjena u zakonima i korištenim tehnologijama koje bi mogle izazvati promjene u softveru.
 
 ### 2.6. Ostalo
 Nema potrebe za elaboracijom dodatnih aspekata.
