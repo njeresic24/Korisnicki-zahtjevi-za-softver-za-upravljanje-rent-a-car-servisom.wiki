@@ -127,7 +127,8 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 <img width="1366" height="768" alt="2 - Početno sučelje za odabir korisničke uloge" src="https://github.com/user-attachments/assets/7d2cf1a8-6463-4a11-84cf-be3acb69f043" />
 
   
-<img width="1366" height="768" alt="Prijava u app" src="https://github.com/user-attachments/assets/6f3057f5-9d00-4542-b1c9-c51fd3af3b31" />
+<img width="1366" height="768" alt="Prijava u app" src="https://github.com/user-attachments/assets/c6c6d472-f696-49d3-8545-f202dc1eef15" />
+
 
 
 
