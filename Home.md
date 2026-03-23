@@ -157,7 +157,8 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | **Izvor** | Zaposlenici rent-a-car servisa |
 
 **Skica: Prikaz voznog parka.**
-<img width="1917" height="923" alt="3 - Prikaz voznog parka (FZ-3-)" src="https://github.com/user-attachments/assets/80599322-e8d6-4a53-babd-8b37de75fbf6" />
+<img width="1918" height="912" alt="VOZNI PARK 2" src="https://github.com/user-attachments/assets/3439aa09-02d7-4f1f-b631-cb693707ca50" />
+
 
 
 ---
@@ -304,7 +305,8 @@ Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 
 ---
 ### **5.3. Prikaz voznog parka.**
-<img width="1917" height="923" alt="3 - Prikaz voznog parka (FZ-3-)" src="https://github.com/user-attachments/assets/fd23abe7-269a-4128-ba3c-226632c08001" />
+<img width="1918" height="912" alt="VOZNI PARK 2" src="https://github.com/user-attachments/assets/b33f4949-59a8-4e69-99b5-3abed5e32fc5" />
+
 
 ---
 ### **5.4. Prikaz unosa novog vozila.**
