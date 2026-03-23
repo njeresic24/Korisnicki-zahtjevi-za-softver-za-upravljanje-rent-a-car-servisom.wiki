@@ -39,7 +39,7 @@ Očekivane dobrobiti uključuju bolju organizaciju poslovanja, smanjenje pogreš
 ### 1.3. Definicije, akronimi i skraćenice
 
 * **Vozilo** - sredstvo za najam (osobni automobil, putnički ili teretni kombi, limuzina).
-* **Rezervacija** - zapis o najmu vozila koji uključuje korisnika i vremenski period najma.
+* **Rezervacija** - zapis o najmu vozila koji uključuje klijenta i vremenski period najma.
 * **Servis vozila** - planirani tehnički pregled i održavanje vozila zbog sigurnosti i registracije.
 * **Zaposlenik** - korisnik sustava s ovlastima unosa i pregleda podataka o vozilima, upravljanja rezervacijama i servisima te evidentiranja povrata vozila.
 * **Voditelj servisa** - korisnik sustava koji, uz sve funkcije zaposlenika, ima pristup izvještajima i financijama.
