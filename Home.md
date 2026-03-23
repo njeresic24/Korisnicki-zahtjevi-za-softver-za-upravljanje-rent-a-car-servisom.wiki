@@ -123,10 +123,11 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | **Prioritet [1-5]** | 1 |
 | **Izvor** | Zaposlenici rent-a-car servisa |
 
-**Skica:**  
-![Slika 1. Početno sučelje za odabir korisničke usluge.](
-<img width="1366" height="768" alt="2 - Početno sučelje za odabir korisničke uloge" src="https://github.com/user-attachments/assets/bc3dbdce-44db-4a94-ae39-cd42767f0786" />
-)
+**Skica: Početno sučelje za odabir korisničke uloge i Prijava korisnika u aplikaciju.**
+<img width="1366" height="768" alt="2 - Početno sučelje za odabir korisničke uloge" src="https://github.com/user-attachments/assets/7d2cf1a8-6463-4a11-84cf-be3acb69f043" />
+
+  
+<img width="1366" height="768" alt="1 – Prijava korisnika u aplikaciju (FZ-1)" src="https://github.com/user-attachments/assets/d4b4137f-aa2e-4091-b6aa-bd3cf0d641a6" />
 
 
 ---
@@ -139,6 +140,10 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | **Prioritet [1-5]** | 1 |
 | **Izvor** | Zaposlenici rent-a-car servisa |
 
+**Skica: Prikaz unosa novog vozila.**
+<img width="1912" height="923" alt="4 – Prikaz unosa novog vozila (FZ-2)" src="https://github.com/user-attachments/assets/f47186d4-4287-42cc-a65e-1673bae561e1" />
+
+
 ---
 
 | **Identifikator** | **FZ-3** |
@@ -148,6 +153,10 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | **Način provjere** | Popis vozila i njihovih podataka treba biti trajno zapisan i vidljiv u sustavu. |
 | **Prioritet [1-5]** | 1 |
 | **Izvor** | Zaposlenici rent-a-car servisa |
+
+**Skica: Početna stranica aplikacije nakon uspješne prijave**
+<img width="1918" height="925" alt="3 – Početna stranica aplikacije (nakon prijave) (FZ-3)" src="https://github.com/user-attachments/assets/602d8891-4c73-4c24-9526-4749131ad291" />
+
 
 ---
 
@@ -179,6 +188,10 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | **Prioritet [1-5]** | 1 |
 | **Izvor** | Zaposlenici rent-a-car servisa |
 
+**Skica: Prikaz unosa servisa.**
+<img width="1916" height="922" alt="6 – Prikaz unosa servisa (FZ-6)" src="https://github.com/user-attachments/assets/4853d047-32fb-490c-8c12-4f55a6d2495f" />
+
+
 ---
 
 | **Identifikator** | **FZ-7** |
@@ -209,6 +222,10 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | **Prioritet [1-5]** | 2 |
 | **Izvor** | Zaposlenici rent-a-car servisa |
 
+**Skica: Prikaz statističkih podataka o korištenju vozila i dobiti po vozilu.**
+<img width="1918" height="922" alt="7 - Prikaz statističkih podataka o korištenju vozila i dobiti po vozilu (FZ-9)" src="https://github.com/user-attachments/assets/305b8815-8284-447b-ab85-bf379222a450" />
+
+
 ---
 
 | **Identifikator** | **FZ-10** |
@@ -229,6 +246,11 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | **Prioritet [1-5]** | 2 |
 | **Izvor** | Zaposlenici rent-a-car servisa |
 
+**Skica: Prikaz vozila kojima je potrebno servisiranje.**
+<img width="1917" height="923" alt="5 – Prikaz vozila kojima ističe registracija za manje od 30 dana (FZ-11)" src="https://github.com/user-attachments/assets/0e08bf56-aac6-4f95-8f54-c6803424c9aa" />
+
+
+---
 
 ### 3.1. Dinamika realizacije zahtjeva
 U aplikaciji će biti realizirani svi zahtjevi:
