@@ -154,8 +154,8 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | **Prioritet [1-5]** | 1 |
 | **Izvor** | Zaposlenici rent-a-car servisa |
 
-**Skica: Početna stranica aplikacije nakon uspješne prijave**
-<img width="1918" height="925" alt="3 – Početna stranica aplikacije (nakon prijave) (FZ-3)" src="https://github.com/user-attachments/assets/602d8891-4c73-4c24-9526-4749131ad291" />
+**Skica: Prikaz voznog parka.**
+<img width="1917" height="923" alt="3 - Prikaz voznog parka (FZ-3-)" src="https://github.com/user-attachments/assets/80599322-e8d6-4a53-babd-8b37de75fbf6" />
 
 
 ---
