@@ -123,6 +123,12 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | **Prioritet [1-5]** | 1 |
 | **Izvor** | Zaposlenici rent-a-car servisa |
 
+**Skica:**  
+![Slika 1. Početno sučelje za odabir korisničke usluge.](
+<img width="1366" height="768" alt="2 - Početno sučelje za odabir korisničke uloge" src="https://github.com/user-attachments/assets/bc3dbdce-44db-4a94-ae39-cd42767f0786" />
+)
+
+
 ---
 
 | **Identifikator** | **FZ-2** |
