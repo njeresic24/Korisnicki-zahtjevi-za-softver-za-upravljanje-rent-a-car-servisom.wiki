@@ -281,6 +281,7 @@ U aplikaciji će biti realizirani svi zahtjevi:
 
 ### 4.2. Upotrebljivost softvera
 **NFZ-3** - Administrativne funkcionalnosti bit će dostupne samo ovlaštenim korisnicima.
+
 **NFZ-4** - Sustav će omogućiti jednostavno korištenje i navigaciju za korisnike bez tehnološkog predznanja.
 
 ### 4.3. Performanse softvera
