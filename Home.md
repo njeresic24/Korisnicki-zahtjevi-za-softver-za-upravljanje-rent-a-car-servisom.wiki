@@ -124,7 +124,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | **Izvor** | Zaposlenici rent-a-car servisa |
 
 **Skica: Prijava korisnika u sustav.**  
-<img width="1366" height="768" alt="Prijava u app" src="https://github.com/user-attachments/assets/c6c6d472-f696-49d3-8545-f202dc1eef15" />
+<img width="1366" height="768" alt="PI - Rentbox rent-a-car servis" src="https://github.com/user-attachments/assets/49f7d042-963e-4e0c-a08d-625c0af4be8e" />
 
 
 
