@@ -133,8 +133,8 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 
 | **Identifikator** | **FZ-2** |
 | :--- | :--- |
-| **Zahtjev** | Sustav će omogućiti unos novog vozila uz ključne podatke (naziv, marka, datum posljednje registracije, početna kilometraža u tekućoj godini, godište, broj registracije, gorivo, prosječna potrošnja, kategorija). |
-| **Obrazloženje** | U Rentbox je potrebno unijeti sva vozila kako bi se vodila evidencija voznog parka. |
+| **Zahtjev** | Sustav će omogućiti unos novog vozila uz ključne podatke. |
+| **Obrazloženje** | U Rentbox je potrebno unijeti sva vozila i njihove podatke (naziv, marka, datum posljednje registracije, početna kilometraža u tekućoj godini, godište, broj registracije, gorivo, prosječna potrošnja, kategorija) kako bi se vodila evidencija voznog parka. |
 | **Način provjere** | Nakon provedenog unosa podataka, sva vozila trebaju biti trajno zapisana i vidljiva u Rentbox-u. |
 | **Prioritet [1-5]** | 1 |
 | **Izvor** | Zaposlenici rent-a-car servisa |
@@ -162,7 +162,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 
 | **Identifikator** | **FZ-4** |
 | :--- | :--- |
-| **Zahtjev** | Sustav će omogućiti rezervaciju vozila po satu ili danu uz unos trajanja rezervacije i podataka o klijentu. |
+| **Zahtjev** | Sustav će omogućiti rezervaciju vozila po satu ili danu. |
 | **Obrazloženje** | Unosom rezervacije i podataka o klijentu osigurava se točna evidencija i fleksibilno upravljanje rezervacijama. |
 | **Način provjere** | Unesena rezervacija treba biti trajno zapisana i vidljiva u sustavu. |
 | **Prioritet [1-5]** | 1 |
@@ -186,7 +186,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 
 | **Identifikator** | **FZ-6** |
 | :--- | :--- |
-| **Zahtjev** | Sustav će omogućiti unos termina servisa za vozilo uz označavanje da se radi o servisu. |
+| **Zahtjev** | Sustav će omogućiti unos termina servisa za vozilo. |
 | **Obrazloženje** | Evidencija servisa je potrebna kako bi se osiguralo redovito održavanje vozila. |
 | **Način provjere** | Uneseni termin servisa treba biti trajno zapisan i vidljiv u sustavu. |
 | **Prioritet [1-5]** | 1 |
@@ -200,7 +200,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 
 | **Identifikator** | **FZ-7** |
 | :--- | :--- |
-| **Zahtjev** | Sustav će omogućiti unos podataka o stanju vozila nakon povratka, uključujući kilometražu i oštećenja. |
+| **Zahtjev** | Sustav će omogućiti unos podataka o stanju vozila nakon povratka. |
 | **Obrazloženje** | Sustav evidentira stanje vozila nakon povratka kako bi zaposlenici pratili stanje voznog parka i održavali kvalitetu vozila. |
 | **Način provjere** | Uneseni podaci o stanju vozila trebaju biti trajno zapisani i vidljivi u sustavu. |
 | **Prioritet [1-5]** | 2 |
@@ -210,7 +210,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 
 | **Identifikator** | **FZ-8** |
 | :--- | :--- |
-| **Zahtjev** | Sustav će omogućiti izradu izvještaja o korištenju vozila i financijskim rezultatima u zadanom razdoblju. |
+| **Zahtjev** | Sustav će omogućiti izradu izvještaja o korištenju vozila. |
 | **Obrazloženje** | Izvještaji omogućuju praćenje poslovanja i donošenje poslovnih odluka. |
 | **Način provjere** | Nakon generiranja izvještaja, podaci trebaju biti točno prikazani u skladu s unesenim podacima u sustavu. |
 | **Prioritet [1-5]** | 2 |
